@@ -1,3 +1,5 @@
+// file:///Users/gabe/cs81-module4b-mydataexplorer/myDataJournal.js
+
 const weekData = [
     {day: "Monday", sleepHours: "7", screenTime: "6", mood: "Tired", caffineIntake: "2", focusLevel: "4"},
     {day: "Tuesday", sleepHours: "9", screenTime: "5", mood: "Relaxed", caffineIntake: "2", focusLevel: "5"},
